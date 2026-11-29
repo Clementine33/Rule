@@ -1,9 +1,10 @@
+*.lock
+.env
+.prettierrc
 .python-version
 .venv/
+.vscode
+Mihomo
 pyproject.toml
 requirements*
-*.lock
-query.py
 sort-yaml.py
-Mihomo
-.prettierrc
