@@ -1,0 +1,22 @@
+payload:
+# cachy optimized package repo -- https://dashboard.cachyos.org/mirrors
+  - 'archlinux.cachyos.org'
+  - 'at.cachyos.org'
+  - 'cachyos-mirror.m1k.cloud'
+  - 'cachyos.next-works.it'
+  - 'cdn77.cachyos.org'
+  - 'cdn.lansing2600.org'
+  - 'mirror.arch-linux.ch'
+  - 'mirror.hjk.gg'
+  - 'mirror.mergedcloud.de'
+  - 'mirror.pileus.kr'
+  - 'mirror.zyner.org'
+  - 'mirror5.krfoss.org'
+  - 'mirror6.krfoss.org'
+  - 'mirror.krfoss.org'
+  - 'mirrors.lansing2600.org'
+  - 'us-mnz.soulharsh007.dev'
+  - 'us.cachyos.org'
+# arch
+  - '+.mirror.pkgbuild.com'
+  - 'mirror.rackspace.com'

@@ -1,5 +1,6 @@
 payload:
   - '+.aws.cdn.hf.co'
+  - '+.debian.org'
   - '+.download.prss.microsoft.com '
   - '+.gofile.io'
   - '+.huggingface.co'
@@ -15,7 +16,6 @@ payload:
   - '.s3.amazonaws.com'
   - '.stream.co.jp'
   - '.stream.ne.jp'
-  - 'archlinux.cachyos.org'
   - 'b2.civitai.com'
   - 'bacon.bunkr.ru'
   - 'cdn-lfs-us-1.hf.co'
